@@ -1,9 +1,9 @@
 {
-  "total_calculations": 1349,
+  "total_calculations": 1350,
   "unique_users": 34,
-  "total_revenue": 166641104.0,
+  "total_revenue": 166791104.0,
   "countries": 7,
-  "last_updated": "2026-11-29 23:41:15",
+  "last_updated": "2026-11-30 06:07:19",
   "top_users": {
     "Puru Chauhan": 36600000.0,
     "Yashas Reddy": 24535300.0,
@@ -12,7 +12,7 @@
     "Ankit Kanwara": 13700850.0
   },
   "country_breakdown": {
-    "India": 1066,
+    "India": 1067,
     "APAC": 107,
     "Africa": 105,
     "MENA": 28,
@@ -21,7 +21,7 @@
     "Europe": 6
   },
   "route_breakdown": {
-    "volumes": 1270,
+    "volumes": 1271,
     "bundle": 79
   },
   "ai_model_counts_global": {
@@ -1003,34 +1003,34 @@
     "India": {
       "currency": "\u20b9",
       "platform_fee": {
-        "average": 155951.3602251407,
+        "average": 155945.78256794752,
         "min": 1650.0,
         "max": 1500000.0,
         "median": 150000.0
       },
       "ai_message": {
-        "average": 1.2149238007973735,
+        "average": 1.2147223726804124,
         "min": 0.0,
         "max": 35.201985,
         "median": 1.0,
         "list": 1.0
       },
       "advanced_message": {
-        "average": 0.46380393996247654,
+        "average": 0.4638378631677601,
         "min": 0.015,
         "max": 1.5,
         "median": 0.5,
         "list": 0.5
       },
       "basic_marketing_message": {
-        "average": 0.13790337711069417,
+        "average": 0.13791471415182752,
         "min": 0.0,
         "max": 0.5,
         "median": 0.15,
         "list": 0.15
       },
       "basic_utility_message": {
-        "average": 0.02859005628517824,
+        "average": 0.028591377694470482,
         "min": 0.0,
         "max": 0.05,
         "median": 0.03,
@@ -1043,34 +1043,34 @@
         "median": 0
       },
       "committed_amount": {
-        "average": 1404456.4353741496,
+        "average": 1401278.932126697,
         "min": 0.0,
         "max": 500000000.0,
         "median": 0.0
       },
       "one_time_dev_cost": {
-        "average": 19790.29455909944,
+        "average": 19790.491096532332,
         "min": 0.0,
         "max": 25000.0,
         "median": 20000.0
       },
       "bot_ui_manday_cost": {
-        "average": 19790.29455909944,
+        "average": 19790.491096532332,
         "min": 0.0,
         "max": 25000.0,
         "median": 20000.0
       },
       "custom_ai_manday_cost": {
-        "average": 29770.56472795497,
+        "average": 29770.77975632615,
         "min": 0.0,
         "max": 40000.0,
         "median": 30000.0
       },
       "discounts": {
-        "ai_message": -1.8073468720622974,
-        "advanced_message": 0.25288565634386956,
-        "basic_marketing_message": 1.597769028871391,
-        "basic_utility_message": 0.9778658738024443,
+        "ai_message": -1.8055714822076196,
+        "advanced_message": 0.25264296377540135,
+        "basic_marketing_message": 1.5961979678793838,
+        "basic_utility_message": 0.9768976897689766,
         "bot_ui_manday_rate": 0,
         "custom_ai_manday_rate": 0
       },
@@ -1147,7 +1147,8 @@
         750000.0,
         700000.0,
         1400000.0,
-        1700000.0
+        1700000.0,
+        150000.0
       ],
       "weekly_revenue_labels": [
         "2025-07-13",
@@ -1222,7 +1223,8 @@
         "2026-11-08",
         "2026-11-15",
         "2026-11-22",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-06"
       ],
       "clv": [
         36600000.0,
@@ -1249,10 +1251,10 @@
         "Saathwik"
       ],
       "service_usage": [
-        1295.10877165,
-        494.415,
-        147.005,
-        30.477000000000004
+        1296.10877165,
+        494.915,
+        147.15499999999997,
+        30.507000000000005
       ],
       "service_labels": [
         "ai_price",
@@ -1263,7 +1265,7 @@
       "manday_efficiency": [
         475000.0,
         200000.0,
-        42982.45614035088,
+        41600.0,
         36557.37704918033,
         34781.84991273996,
         28571.428571428572,
@@ -1290,7 +1292,7 @@
         4,
         13,
         27,
-        84,
+        85,
         141,
         137,
         115,
@@ -1331,7 +1333,7 @@
         "23.0:00"
       ],
       "weekday_counts": [
-        194,
+        195,
         220,
         247,
         226,
@@ -1349,7 +1351,7 @@
         "Sunday"
       ],
       "route_revenue": [
-        153301650.0,
+        153451650.0,
         12942500.0
       ],
       "route_labels": [
@@ -1357,16 +1359,16 @@
         "bundle"
       ],
       "route_counts": [
-        993,
+        994,
         73
       ],
       "bot_ui_manday_rate": {
         "list": 20000,
-        "average": 19790.29455909944
+        "average": 19790.491096532332
       },
       "custom_ai_manday_rate": {
         "list": 30000,
-        "average": 29770.56472795497
+        "average": 29770.77975632615
       }
     },
     "LATAM": {
@@ -2451,34 +2453,34 @@
       "South": {
         "currency": "\u20b9",
         "platform_fee": {
-          "average": 153373.22916666666,
+          "average": 153366.2162162162,
           "min": 1650.0,
           "max": 950000.0,
           "median": 150000.0
         },
         "ai_message": {
-          "average": 1.1750859708333332,
+          "average": 1.1747219667359667,
           "min": 0.0,
           "max": 26.401488999999998,
           "median": 1.0,
           "list": 1.0
         },
         "advanced_message": {
-          "average": 0.44986458333333335,
+          "average": 0.44996881496881497,
           "min": 0.015,
           "max": 1.5,
           "median": 0.5,
           "list": 0.5
         },
         "basic_marketing_message": {
-          "average": 0.13288541666666667,
+          "average": 0.13292099792099793,
           "min": 0.0,
           "max": 0.5,
           "median": 0.15,
           "list": 0.15
         },
         "basic_utility_message": {
-          "average": 0.027758333333333343,
+          "average": 0.027762993762993772,
           "min": 0.0,
           "max": 0.05,
           "median": 0.03,
@@ -2491,34 +2493,34 @@
           "median": 0
         },
         "committed_amount": {
-          "average": 6439.393939393939,
+          "average": 6390.977443609023,
           "min": 0.0,
           "max": 200000.0,
           "median": 0.0
         },
         "one_time_dev_cost": {
-          "average": 19648.541666666668,
+          "average": 19649.27234927235,
           "min": 0.0,
           "max": 25000.0,
           "median": 20000.0
         },
         "bot_ui_manday_cost": {
-          "average": 19648.541666666668,
+          "average": 19649.27234927235,
           "min": 0.0,
           "max": 25000.0,
           "median": 20000.0
         },
         "custom_ai_manday_cost": {
-          "average": 29532.129166666666,
+          "average": 29533.10187110187,
           "min": 0.0,
           "max": 40000.0,
           "median": 30000.0
         },
         "discounts": {
-          "ai_message": -4.882468851120378,
-          "advanced_message": -0.4550827423167849,
-          "basic_marketing_message": 2.219796215429403,
-          "basic_utility_message": 0.694752402069475,
+          "ai_message": -4.871877812397775,
+          "advanced_message": -0.45411653691908477,
+          "basic_marketing_message": 2.214960058097313,
+          "basic_utility_message": 0.6932153392330382,
           "bot_ui_manday_rate": 0,
           "custom_ai_manday_rate": 0
         }
@@ -2906,16 +2908,16 @@
   },
   "funnel": {
     "counts": {
-      "volumes": 1313,
+      "volumes": 1314,
       "prices": 473,
-      "results": 435,
+      "results": 436,
       "sow_details": 233,
       "sow_download": 101
     },
     "conversion": {
-      "volumes_to_prices": 36.02437166793602,
-      "prices_to_results": 91.9661733615222,
-      "results_to_sow_details": 53.5632183908046,
+      "volumes_to_prices": 35.99695585996956,
+      "prices_to_results": 92.17758985200845,
+      "results_to_sow_details": 53.44036697247706,
       "sow_details_to_sow_download": 43.34763948497854
     }
   },
@@ -2923,7 +2925,7 @@
     1016.8224299065421,
     1144.2857142857142,
     1791.6666666666667,
-    155951.3602251407,
+    155945.78256794752,
     2542.740740740741,
     2258.9285714285716,
     2535.0
@@ -2932,7 +2934,7 @@
     0.010542056074766352,
     0.014561904761904767,
     0.0267,
-    1.2149238007973735,
+    1.2147223726804124,
     0.030640740740740743,
     0.01920714285714286,
     0.01095
