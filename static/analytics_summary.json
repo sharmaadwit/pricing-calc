@@ -3,7 +3,7 @@
   "unique_users": 34,
   "total_revenue": 177168654.0,
   "countries": 7,
-  "last_updated": "2026-12-29 05:54:26",
+  "last_updated": "2026-12-29 16:56:46",
   "top_users": {
     "Puru Chauhan": 36600000.0,
     "Yashas Reddy": 24535300.0,
@@ -2920,14 +2920,14 @@
   },
   "funnel": {
     "counts": {
-      "volumes": 1404,
+      "volumes": 1405,
       "prices": 512,
       "results": 462,
       "sow_details": 250,
       "sow_download": 108
     },
     "conversion": {
-      "volumes_to_prices": 36.46723646723647,
+      "volumes_to_prices": 36.44128113879004,
       "prices_to_results": 90.234375,
       "results_to_sow_details": 54.112554112554115,
       "sow_details_to_sow_download": 43.2
